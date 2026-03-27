@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Neumorphism */
+.neu {
+  background: #f8e1ec;
+  box-shadow: 8px 8px 16px #e0c3cd, -8px -8px 16px #ffffff;
+  border-radius: 20px;
+}
+
+.neu-inset {
+  background: #f8e1ec;
+  box-shadow: inset 5px 5px 10px #e0c3cd, inset -5px -5px 10px #ffffff;
+  border-radius: 15px;
+}
